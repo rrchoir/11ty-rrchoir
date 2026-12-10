@@ -4,6 +4,7 @@ start_date: 2026-12-11T17:00:00.000-05:00
 duration: ""
 summary: Lighting up the night with solidarity and wishing everyone ICE-free holidays.
 songs:
+  - "Code of Conduct Song "
   - It's Okay to Change Your Mind
   - Singing Resistance Songs
   - We Are Here
