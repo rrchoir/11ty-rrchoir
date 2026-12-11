@@ -15,7 +15,7 @@ resources:
 ---
 We are here. (Echo) \
 In our city. (Echo) \
-Our love for each other will carry us through.\
+Our love for each other will carry us through (carry us through) \
 Yes, our love for each other will carry us through 
 
 **Other verses:**
